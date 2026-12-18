@@ -26,9 +26,55 @@
     </header>
     <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-20 text-center">
         <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">영상 제작</h1>
-        <p class="mt-8 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-6 py-16 text-slate-600 dark:text-slate-400">
-            아직 등록된 영상이 없습니다.
-        </p>
+        <section class="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6 text-left" aria-label="제작 영상 목록">
+            <article class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+                <h2 class="px-5 py-4 text-lg font-bold tracking-tight">화장품 광고영상</h2>
+                <div class="aspect-video bg-black">
+                    <video class="w-full h-full object-contain" controls playsinline preload="metadata" aria-label="화장품 광고영상">
+                        <source src="./assets/videos/aquenne-product-film.mp4" type="video/mp4">
+                        <a href="./assets/videos/aquenne-product-film.mp4">영상 다운로드</a>
+                    </video>
+                </div>
+                
+            </article>
+            <article class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+                <h2 class="px-5 py-4 text-lg font-bold tracking-tight">데미안 영상화 작업(미완성)</h2>
+                <div class="aspect-video bg-black">
+                    <iframe class="w-full h-full border-0" src="https://www.youtube-nocookie.com/embed/MEQM2_8YfkE" title="데미안 영상화 작업(미완성)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <div class="px-5 py-3"><a class="text-sm font-medium text-emerald-600 dark:text-emerald-400 hover:underline" href="https://youtu.be/MEQM2_8YfkE" target="_blank" rel="noopener noreferrer">YouTube에서 보기 ↗</a></div>
+            </article>
+            <article class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+                <h2 class="px-5 py-4 text-lg font-bold tracking-tight">도면영상1</h2>
+                <div class="aspect-video bg-black">
+                    <video class="w-full h-full object-contain" controls playsinline preload="metadata" aria-label="도면영상1">
+                        <source src="./assets/videos/hvac-walkthrough.mp4" type="video/mp4">
+                        <a href="./assets/videos/hvac-walkthrough.mp4">영상 다운로드</a>
+                    </video>
+                </div>
+                
+            </article>
+            <article class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+                <h2 class="px-5 py-4 text-lg font-bold tracking-tight">도면영상2</h2>
+                <div class="aspect-video bg-black">
+                    <video class="w-full h-full object-contain" controls playsinline preload="metadata" aria-label="도면영상2">
+                        <source src="./assets/videos/hvac-construction.mp4" type="video/mp4">
+                        <a href="./assets/videos/hvac-construction.mp4">영상 다운로드</a>
+                    </video>
+                </div>
+                
+            </article>
+            <article class="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+                <h2 class="px-5 py-4 text-lg font-bold tracking-tight">헤이젠 영상</h2>
+                <div class="aspect-video bg-black">
+                    <video class="w-full h-full object-contain" controls playsinline preload="metadata" aria-label="헤이젠 영상">
+                        <source src="./assets/videos/heygen-video.mp4" type="video/mp4">
+                        <a href="./assets/videos/heygen-video.mp4">영상 다운로드</a>
+                    </video>
+                </div>
+                
+            </article>
+        </section>
     </main>
 </body>
 </html>
